@@ -1,5 +1,7 @@
 # Memory: architecture (PHP Monolith Directory Structure & Locked Modules)
 
+<!-- last-verified: 2026-12-22 -->
+
 Defines directory layout and architecture of the TidyFactor PHP Modular Monolith.
 
 ---
