@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "scanner_version": "2.14.0",
+  "rules": [],
+  "fingerprints": [
+    {
+      "hash": "sha256:2287a5baaa6b19bf4122bdd4d318af47639397a0f30fba77ff988d6ebb613934",
+      "rule_id": "AST4",
+      "file": "publish_npm.py",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:4f396b168c4f1a96bcfca6283a10ecd35c4041c1d2375c8055b0453edaa5ef44",
+      "rule_id": "LP3",
+      "file": "SKILL.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:722cc19a816512403d21c9e413c36dabded75f4edd77a368baf97a6aee11e8ee",
+      "rule_id": "RP1",
+      "file": "README.ar.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:da0fc6d296e6ae7743bc881dc040fb7f500708a0c02e6ab83f0f5f2c12609743",
+      "rule_id": "RP1",
+      "file": "README.ar.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:2067efb2dfb7876f645b8fff1f0c765e1e32953f4ae14821aa7f9747128c155b",
+      "rule_id": "RP1",
+      "file": "README.ar.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:637478924c2a4af2815b010ac21a05f3806bd41d9d610911b3cfd1def50d47e5",
+      "rule_id": "RP1",
+      "file": "README.de.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:e345be06f9d43f3aea950d599bdce03863dabc2954808cbfef9bdc3d758783e1",
+      "rule_id": "RP1",
+      "file": "README.es.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:6c622900a107c187f4d95e9ad15cb33c8363f6cada745756ca91c31f0973c266",
+      "rule_id": "RP1",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:9f405238067e142ff55d4fc37c1fa33ac4b2bc2b51e28a47fd8665c6530649f7",
+      "rule_id": "RP1",
+      "file": "README.fr.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:7b97fabe77f86e91bdec2ccaa835b7a0af6928e67a3003fae50646637ed1fdfd",
+      "rule_id": "RP1",
+      "file": "README.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:949113243a994f40ed9b72693db8e919470785226cea409728ab85637dd5b7a3",
+      "rule_id": "RP1",
+      "file": "README.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:96458f5dc0d8ec6658fbe765c9c6036e315121d182c101a89f4e1f70a2c62a9a",
+      "rule_id": "RP1",
+      "file": "README.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:e575c95c347c356b8383c99d6530138c2ebdd2c7185df1d46e1d6c8c8e1438f6",
+      "rule_id": "RP1",
+      "file": "README.pt.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:2f039f0c20b93c7a30306eb5f87ecd7ed5e39ccaa89c9928f41c18b2ec4e08eb",
+      "rule_id": "RP1",
+      "file": "README.zh.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:c8e292531f36892d187767cc49ae990c600833b224ace40c2ba6177eb7b1e66a",
+      "rule_id": "RP1",
+      "file": "bin/create-kit.js",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:4afc196ab627152cffacec3dfb5bf82da1db9de90ef7d624e4bad1bb9f64474d",
+      "rule_id": "P2",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:9cc848faa39ae624f5e7a9cf909fa06f8be68c2195cd7cbfd62a4dd72df3b7f4",
+      "rule_id": "P2",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    },
+    {
+      "hash": "sha256:6e3859ef3c312ed04b859243fdd080259ca5b90b6b53815e27ce0cdffc7c3c1a",
+      "rule_id": "P2",
+      "file": "README.fa.md",
+      "reason": "Accepted finding (auto-generated baseline)"
+    }
+  ]
+}
