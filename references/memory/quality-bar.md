@@ -1,5 +1,7 @@
 # Memory: quality-bar (PHP Modular Monolith Anti-Slop & Quality Gate)
 
+<!-- last-verified: 2026-12-22 -->
+
 Enforces modern PHP 8.2+ strict typing, PSR-12 formatting, Medoo prepared statement security, and zero hardcoded credentials.
 
 ---
